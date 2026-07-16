@@ -46,7 +46,21 @@ When using Gherkin elsewhere (discovery appendices), use GIVEN / WHEN / THEN.
 - **Identify the highest-risk unresolved item and call it out at the top.** Do not bury the most uncertain or consequential item in a table row. If one question makes the rest of the analysis contingent, say so prominently.
 - **Consultation findings override documentation assumptions.** When a stakeholder says something different to what documentation implies, the stakeholder finding takes precedence and earlier rows must be updated — not left as-is with a footnote.
 
-For discovery documents, follow Confluence **Digital Discovery Templates (Cursor)** — **Full** for cross-squad or customer-facing work; **Lite** for single-squad bug fixes and minor enhancements.
+For discovery documents, **always** use the **OR Discovery Template** at `.cursor/templates/or-discovery-template.md`. Do not produce discovery pages with a different structure unless the user explicitly requests a deviation.
+
+Apply the full seven-section template for every feature discovery page. For single-squad bug fixes and minor enhancements, keep the same section headings but mark non-applicable subsections as **N/A** rather than omitting them.
+
+### OR Discovery Template — mandatory sections
+
+1. **Initiative Overview** — opportunity canvas or table: benefit, hypothesis, success measures / key results, initiative name, contributors, scope (in / out), supporting documentation, problem / opportunity.
+2. **Stakeholders** — primary, secondary, tertiary.
+3. **Current State Analysis** — current processes, known integration points, pain points, data and metrics.
+4. **Future State Vision** — desired outcomes, benefits.
+5. **Requirements** — functional requirements (`REQ-001`, …), user flow / solution architecture / data flow diagrams, Figma designs, non-functional requirements (`REQC-`, `REQP-`, `REQS-`, `REQA-`).
+6. **Dependencies** — internal (Digital tribe), cross-tribe, vendor.
+7. **Risks and Constraints** — risk, impact, likelihood, mitigation strategies.
+
+Prepend a **Business Snapshot** summary table and call out the **highest-risk unresolved item** at the top. Version every artefact incrementally (v1, v2, v3).
 
 ## Compliance and PII rules
 
